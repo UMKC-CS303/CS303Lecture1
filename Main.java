@@ -77,8 +77,9 @@ public class Main {
         people.add(p1);
         people.add(p2);
         people.add(p3);
-
-                
+        System.out.println(p2);
+        System.out.println(p3);            
+            
         System.out.println("\n\nPrinting People");
         for (Person p : people){
             System.out.printf("%-4c %-15s %-15s %5d \n",p.getType(), p.getFName(), p.getLName(), p.getAge());
