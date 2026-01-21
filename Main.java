@@ -90,18 +90,28 @@ public class Main {
             System.out.println(p.getFName() + " :: " + p);
         }
 
-        System.out.println("\n\nExample 3: Arrays & Arraylists");
+        System.out.println("\n\nExample 3: Arrays ");
         int[] arr1 = {1,2,3,4,5,6,7};
         int[] arr2 = arr1.clone();
         int[] arr3 = arr2;
  
-
         System.out.println("arr1.hashCode()  = " + arr1.hashCode());
         System.out.println("arr2.hashCode()  = " + arr2.hashCode());
         System.out.println("arr3.hashCode()  = " + arr3.hashCode());
-        System.out.println("arr1.toString()     = " + arr1.toString()); 
-        System.out.println("arr1.getClass()    = " + arr1.getClass());
+        System.out.println("arr1.toString()  = " + arr1.toString()); 
+        System.out.println("arr1.getClass()  = " + arr1.getClass());
         System.out.println("Arrays.toString(arr1) = " + Arrays.toString(arr1));
+
+
+        System.out.println("\n\nExample 4: Arraylists");
+        ArrayList <Integer> myList4 = new ArrayList <Integer>(Arrays.asList(5,6,7 ));
+
+        for (int i = 1; i < 4; i++)
+            myList4.add(i*10);
+
+        myList4.add(2,-6);
+        myList4.remove(5);
+        System.out.println(myList4);
 
         input.close();
     }

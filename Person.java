@@ -22,4 +22,5 @@ public class Person{
     public String getLName() { return lname;}
     public int getAge() { return age;}
     public void setLName(String l) { lname = l;}
+    public void setFName(String f) { fname = f;}
 }
